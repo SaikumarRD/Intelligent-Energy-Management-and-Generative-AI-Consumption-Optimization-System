@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+data/lake/
+data/raw/bdg2/*.csv
+data/energy_platform.db
+mlruns/
+artifacts/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/

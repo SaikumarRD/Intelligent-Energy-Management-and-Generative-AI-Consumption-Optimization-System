@@ -1,0 +1,20 @@
+[
+  {
+    "id": "qa-1",
+    "query": "What cooling setpoint range is allowed during occupied business hours and unoccupied night setback?",
+    "expected_source": "ashrae_energy_policy.md",
+    "expected_keywords": ["21.0", "25.5", "26.5"]
+  },
+  {
+    "id": "qa-2",
+    "query": "How should a centrifugal water chiller be reset to improve COP and handle 14:00-19:00 peak load?",
+    "expected_source": "hvac_chiller_manual.md",
+    "expected_keywords": ["chilled water", "COP", "pre-cool"]
+  },
+  {
+    "id": "qa-3",
+    "query": "When is the commercial on-peak Time-of-Use window and what loads should be deferred?",
+    "expected_source": "tariff_demand_policy.md",
+    "expected_keywords": ["14:00-19:00", "0.24", "EV"]
+  }
+]
